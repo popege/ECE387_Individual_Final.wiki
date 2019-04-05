@@ -16,7 +16,9 @@ The device would contain songs preloaded onto it, with various beats per minute.
 **Additional Possible Goals**
 
 -Implementing an LCD screen to show data like steps per minute as well as the song playing (could be problematic because of additional wiring and weight, assuming the user will be wearing the item)
+
 -Extra cosmetic detail such as a way to wear the device(i.e a wristband, armstrap, and/or a shell covering the device because the user will most like be perspiring)
+
 -Ability for user to add their own songs(would need code to calculate approximate beats per minute for new songs added)
 
 **Materials Needed**
