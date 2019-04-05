@@ -12,3 +12,17 @@ My main goal for this project would be to implement a device that tracks the num
 **Preliminary Goals**
 
 The device would contain songs preloaded onto it, with various beats per minute. I would need to write code to tell the device which songs are in which beats per minute category. Then I would implement a StepTracker to calculate the steps per minute taken by the individual, and use that to select a song. From then on I would measure the steps taken per minute again after 60-90 seconds, and compare that to the current song being played. If the steps per minute has changed drastically compared to the current song, the song will change. Otherwise, the current song will continue to be played until another steps per minute measurement has been taken and new data can be compared. 
+
+**Additional Possible Goals**
+
+-Implementing an LCD screen to show data like steps per minute as well as the song playing (could be problematic because of additional wiring and weight, assuming the user will be wearing the item)
+-Extra cosmetic detail such as a way to wear the device(i.e a wristband, armstrap, and/or a shell covering the device because the user will most like be perspiring)
+-Ability for user to add their own songs(would need code to calculate approximate beats per minute for new songs added)
+
+**Materials Needed**
+
+-Microcontroller (Arduino Uno)
+-Bluetooth module (Most likely HC-05)
+-Force Sensitive Resistor (to track steps)
+-Micro SD card to store music
+-Micro SD card reader for Arduino
