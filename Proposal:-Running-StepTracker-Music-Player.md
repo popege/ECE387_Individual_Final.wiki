@@ -22,7 +22,11 @@ The device would contain songs preloaded onto it, with various beats per minute.
 **Materials Needed**
 
 -Microcontroller (Arduino Uno)
+
 -Bluetooth module (Most likely HC-05)
+
 -Force Sensitive Resistor (to track steps)
+
 -Micro SD card to store music
+
 -Micro SD card reader for Arduino
