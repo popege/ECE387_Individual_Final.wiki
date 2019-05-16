@@ -25,7 +25,7 @@ The device would contain songs preloaded onto it, with various beats per minute.
 
 -Microcontroller (Arduino Uno)
 
--Bluetooth module (Most likely HC-05)
+-LCD to display information
 
 -Force Sensitive Resistor (to track steps)
 
