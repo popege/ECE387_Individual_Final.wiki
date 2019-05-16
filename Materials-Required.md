@@ -6,5 +6,5 @@ You can find this on [Amazon for $12.](https://www.amazon.com/Elegoo-EL-CB-001-A
 
  
 
-In order to track the steps taken by the user, I used a pressure sensitive resistor, which was placed on the bottom of the shoe or in the shoe under the foot. The sensor allows you to detect physical pressure, squeezing, and weight applied to it. In addition, it acts as a resistor that changes value depending on how much it is pressed.
+In order to track the steps taken by the user, I used a pressure sensitive resistor, which was placed on the bottom of the shoe or in the shoe under the foot. The sensor allows you to detect physical pressure, squeezing, and weight applied to it. In addition, it acts as a resistor that changes value depending on how much it is pressed. The sensor is at around 100,000 Ohms of resistance when not being pressed, but can go down to as low as 500 Ohms when a force of 10,000 grams (22 pounds) is applied to it.
 ![](https://cdn.sparkfun.com//assets/parts/2/9/6/7/09375-1.jpg)
