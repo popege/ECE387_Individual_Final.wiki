@@ -15,4 +15,4 @@ In order to display the information I want (number of steps taken total as well 
 
 Lastly, the most important device needed to implement this design is the Audio device. For this I implemented the SmartWAV Audio Processor from Vizic Technologies. This device has two modes: serial and standalone mode. Within serial mode, The user can upload code to the device for commands. However, standalone mode allows the user to have direct control over some useful inputs using pushbuttons like skip track, rewind, volume up, volume down, and pause/play. This device utilizes a processor that takes data from the MicroSDHC card bay and feeds it via wave files to the onboard 3.5mm audio jack. This can be found on Vizic Technologies' [website for $25.](https://www.vizictechnologies.com/product-page/smartwav-audio-processor)
 
-https://static.wixstatic.com/media/f7ab2a_61f727975faeea8b447e3875de293c88.jpg/v1/fill/w_629,h_668,al_c,q_85/f7ab2a_61f727975faeea8b447e3875de293c88.jpg
+![](https://static.wixstatic.com/media/f7ab2a_61f727975faeea8b447e3875de293c88.jpg/v1/fill/w_629,h_668,al_c,q_85/f7ab2a_61f727975faeea8b447e3875de293c88.jpg)
