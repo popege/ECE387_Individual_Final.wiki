@@ -8,3 +8,7 @@ For the micro controller, I used an Arduino Uno. However, almost all forms of th
 
 In order to track the steps taken by the user, I used a pressure sensitive resistor, which was placed on the bottom of the shoe or in the shoe under the foot. The sensor allows you to detect physical pressure, squeezing, and weight applied to it. In addition, it acts as a resistor that changes value depending on how much it is pressed. The sensor is at around 100,000 Ohms of resistance when not being pressed, but can go down to as low as 500 Ohms when a force of 10,000 grams (22 pounds) is applied to it. You can find one on [Amazon for $7. ](https://www.amazon.com/SENSING-RESISTOR-CIRCLE-1oz-22LB-FLEXIBLE/dp/B00B887CLS/ref=sr_1_4?crid=1P3XV1MPANU5Q&keywords=force+sensitive+resistor&qid=1558027480&s=gateway&sprefix=force+sens%2Caps%2C143&sr=8-4)
 ![](https://cdn.sparkfun.com//assets/parts/2/9/6/7/09375-1.jpg)
+
+
+In order to display the information I want (number of steps taken total as well as average pace per minute) I used a 16x2 LCD display. It's on [Amazon for $6.](https://www.amazon.com/Arducam-Display-Controller-Character-Backlight/dp/B019D9TYMI/ref=sr_1_7?keywords=16x2+lcd&qid=1558027952&s=gateway&sr=8-7) While you will also need a potentiometer to vary the voltage sent to the display from the micro controller, its price is negligible.
+![](https://5.imimg.com/data5/MU/MN/MY-25117786/16x2-lcd-display-green-500x500.jpg)
