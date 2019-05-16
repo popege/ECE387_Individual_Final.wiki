@@ -2,7 +2,9 @@ In order to implement this device, there are 4 main pieces needed: a micro contr
 
 For the micro controller, I used an Arduino Uno. However, almost all forms of the Arduino controllers could be used for this project. 
 ![](https://cdn.shopify.com/s/files/1/0174/1800/products/a000073_front_1_93d36068-b342-4564-8cca-ae2feef26891_1024x1024.jpg?v=1530371789)
-You can find this on [Amazon for $12.](https://www.amazon.com/Elegoo-EL-CB-001-ATmega328P-ATMEGA16U2-Arduino/dp/B01EWOE0UU/ref=sr_1_3?keywords=Arduino+uno&qid=1558026552&s=gateway&sr=8-3) 
+You can find this on [Amazon for $12.](https://www.amazon.com/Elegoo-EL-CB-001-ATmega328P-ATMEGA16U2-Arduino/dp/B01EWOE0UU/ref=sr_1_3?keywords=Arduino+uno&qid=1558026552&s=gateway&sr=8-3)
 
-In order to track the steps taken by the user, I used a pressure sensitive resistor, which was placed on the bottom of the shoe or in the shoe under the foot.
+ 
+
+In order to track the steps taken by the user, I used a pressure sensitive resistor, which was placed on the bottom of the shoe or in the shoe under the foot. The sensor allows you to detect physical pressure, squeezing, and weight applied to it. In addition, it acts as a resistor that changes value depending on how much it is pressed.
 ![](https://cdn.sparkfun.com//assets/parts/2/9/6/7/09375-1.jpg)
