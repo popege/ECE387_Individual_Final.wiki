@@ -9,3 +9,5 @@ The SmartWAV audio processor can play .wav files of music. You can follow these 
 4.) Create folders on your micro SD card for storing the songs. For my project, I created 5 folders: 120bpm, 130bpm, 140bpm, 150bpm, and 160bpm. If you would like to add more tempo folders, you would need to change the code a little bit, but it wouldn't be too difficult.
 
 5.) Add the songs with specific tempos to their respective folders. If you would like to change the order in which you hear the songs during your workout you can shuffle their order by changing their location within the folders.
+
+6.) Mount the micro SD card onto your SmartWAV processor and you're ready to go.
