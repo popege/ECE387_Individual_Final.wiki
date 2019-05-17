@@ -2,5 +2,5 @@ To assemble and wire the device, I recommend that you acquire a breadboard, as i
 
 To wire the force sensitive resistor, you will need a 10k Ohm resistor in series with the connection to ground and to the Analog IO pin. The force sensitive resistor uses a 5V supply.
 
-/Users/gregpope/Desktop/FSR_Schematic.JPG
+![](https://github.com/popege/ECE387_Individual_Final/blob/master/FSR_Schematic.JPG?raw=true)
  
