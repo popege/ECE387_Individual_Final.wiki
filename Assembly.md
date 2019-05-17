@@ -12,5 +12,5 @@ To wire the SmartWAV audio processor, connect the GND and Vcc(3.3V) pins located
 
 To wire the LCD, the pins are labeled 1 through 16 from the left. Pin 1 is Ground and pin 2 is Vcc(5V). Pin 3 is Vo, which will be connected to the signal pin of the 10k potentiometer(the signal pin on the 10K POT should be a lone pin on one side, while the other side will have 2 pins). The potentiometer uses a 5V source, and must be connected to ground as well. Pin 4 is the RS pin, which will go to the digital IO pin 6 on the Arduino. Pin 7 is R/W, which will go to ground, along with Pin 16(cathode). Pin 6 is the E pin, which will go to digital IO pin 7 on the Arduino. Pins 11-14(D4-D7) on the LCD will go to pins 8-11 respectively. Lastly, Pin 15(Anode) will go to a 5V source. 
 
-![](https://github.com/popege/ECE387_Individual_Final/blob/master/FSR_Schematic.JPG?raw=true) 
+![](https://github.com/popege/ECE387_Individual_Final/blob/master/LCD_Schematic.JPG?raw=true)
  
