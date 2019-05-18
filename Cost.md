@@ -8,4 +8,4 @@ LCD - $6
 
 SmartWAV Audio Processor - $25
 
-**Total - $5**
+**Total - $55**
