@@ -17,5 +17,7 @@ To wire the LCD, the pins are labeled 1 through 16 from the left. Pin 1 is Groun
 
 Here is what mine looks like, fully wired. The wires may look messy but they are in the right places. The piece of black tape on the right side of the SmartWAV was just an improvisation to keep some wires from coming out.
 
+https://raw.githubusercontent.com/popege/ECE387_Individual_Final/master/IMG_0573.JPG
+
 ![](https://github.com/popege/ECE387_Individual_Final/blob/master/StepTracker_Actual.JPG?raw=true)
  
